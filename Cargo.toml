@@ -2,6 +2,13 @@
 name = "sqlx-query-dsl"
 version = "0.1.0"
 edition = "2024"
+description = "A query DSL extension for SQLx"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/NewBreach26/sqlx-query-dsl"
+documentation = "https://docs.rs/sqlx-query-dsl"
+readme = "README.md"
+keywords = ["sqlx", "dsl", "database", "mysql", "query-builder"]
+categories = ["database", "development-tools"]
 
 [dependencies]
 sqlx = { version = "0.8", features = ["mysql", "runtime-tokio-rustls","chrono","macros","rust_decimal"] }
